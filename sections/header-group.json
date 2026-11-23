@@ -86,7 +86,7 @@
         "mobile_logo_img_width_int": 75,
         "logo_h1": true,
         "enable_sticky": true,
-        "enable_transparent": true,
+        "enable_transparent": false,
         "transparent_color": "#ffffff",
         "transparent_fade": "#000000",
         "transparent_fade_strength": 25,
